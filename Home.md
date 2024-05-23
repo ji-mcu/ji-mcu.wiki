@@ -1,3 +1,3 @@
 1. 芯片文档：
-[技大一号MCU(RISC-V)芯片设计v3.0.pdf](https://github.com/ji-mcu/ji-mcu/files/15137472/MCU.RISC-V.v3.0.pdf)
-
+[技大一号MCU(RISC-V)芯片设计v4.0.pdf](https://github.com/ji-mcu/ji-mcu/files/15415866/MCU.RISC-V.v4.0.pdf)
+2. FTDI使用：
